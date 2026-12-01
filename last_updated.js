@@ -1,1 +1,1 @@
-document.getElementById('update-time').textContent = '30.11.2026 03:40';
+document.getElementById('update-time').textContent = '01.12.2026 00:17';
